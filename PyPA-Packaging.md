@@ -9,6 +9,14 @@
 
 ![image](https://user-images.githubusercontent.com/96390601/227736381-299089a0-a335-4feb-b082-a05557c87683.png)
 
+4. Install twine: pip install --upgrade twine
+5. Verify twin was installed using pip list
+6. Now you upload to pypi: python -m twine upload --repository pypi dist/*
+
+ 
+
+
+
 
 ### References
 Packaging Python Projects — Python Packaging User Guide. (n.d.). Python.Org. Retrieved January 29, 2023, from https://packaging.python.org/en/latest/tutorials/packaging-projects/
