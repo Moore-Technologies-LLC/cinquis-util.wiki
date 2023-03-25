@@ -1,4 +1,5 @@
 # Python Packaging
+## Steps
 
 1. Install build via pip: pip install --upgrade build
 2. Verify build was installed using pip list
@@ -15,7 +16,8 @@
 
 ![image](https://user-images.githubusercontent.com/96390601/227737821-6416baa1-9101-4372-86d3-a21cea78a035.png)
 
-### Note: The __token__ for username and the pypi-token_value per the referenced instructions don't seem to work for me.  The example above is a manual push from my build environment.
+### Note: 
+The __token__ for username and the pypi-token_value per the referenced instructions don't seem to work for me.  The example above is a manual push from my build environment.
 
  
 
