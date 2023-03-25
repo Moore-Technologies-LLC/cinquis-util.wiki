@@ -1,4 +1,14 @@
-# Python Packaging 
+# Python Packaging
+
+1. Install build via pip: pip install --upgrade build
+2. Verify build was installed using pip list
+
+![image](https://user-images.githubusercontent.com/96390601/227736333-a94a58df-5c8b-4edb-9c3b-874acff02ffd.png)
+
+3. Next run python -m build
+
+![image](https://user-images.githubusercontent.com/96390601/227736381-299089a0-a335-4feb-b082-a05557c87683.png)
+
 
 ### References
 Packaging Python Projects — Python Packaging User Guide. (n.d.). Python.Org. Retrieved January 29, 2023, from https://packaging.python.org/en/latest/tutorials/packaging-projects/
