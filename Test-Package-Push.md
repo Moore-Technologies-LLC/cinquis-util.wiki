@@ -1,0 +1,7 @@
+## Make Virtual Environment
+1. Follow the steps here:
+2. Install the latest cinquis-util package:
+```
+pip install cinquis-util
+```
+![image](https://user-images.githubusercontent.com/96390601/229173075-1997e94e-db6d-4ee1-be8d-35dc54b42fb0.png)
