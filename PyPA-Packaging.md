@@ -6,13 +6,23 @@
 
 ![image](https://user-images.githubusercontent.com/96390601/227736333-a94a58df-5c8b-4edb-9c3b-874acff02ffd.png)
 
-3. Next run python -m build
-
+3. Next run the build tool
+```
+python -m build
+```
+**Note:** Its a good idea to remove old builds prior to using the build command.
+```
+cd dist
+rm -R *.*
+```
 ![image](https://user-images.githubusercontent.com/96390601/227736381-299089a0-a335-4feb-b082-a05557c87683.png)
 
-4. Install twine: pip install --upgrade twine
-5. Verify twin was installed using pip list
-6. Now you upload to pypi: python -m twine upload --repository pypi dist/*
+4. **ONLY IF YOU NEED TO** Install twine: 
+```
+pip install --upgrade twine
+```
+5. Verify twine was installed using pip list
+6. Now you upload to pypi using twine:
 
 ```
 python -m twine upload --repository pypi dist/*
