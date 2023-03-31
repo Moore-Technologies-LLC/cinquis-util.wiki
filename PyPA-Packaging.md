@@ -14,6 +14,10 @@
 5. Verify twin was installed using pip list
 6. Now you upload to pypi: python -m twine upload --repository pypi dist/*
 
+```
+python -m twine upload --repository pypi dist/*
+```
+
 ![image](https://user-images.githubusercontent.com/96390601/227737821-6416baa1-9101-4372-86d3-a21cea78a035.png)
 
 ### Note: 
