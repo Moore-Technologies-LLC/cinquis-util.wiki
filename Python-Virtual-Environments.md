@@ -2,9 +2,21 @@
 ## Setup for Linux Desktop
 ### Steps
 1. make a test directory i.e. mkdir vtestdir
-2. cd to new directory and enter: python -m venv venv
-3. activate venv by entering: source venv/bin/activate
-4. next do a pip list to verify
+```
+mkdir vtestdir
+```
+2. cd to new directory and enter: 
+```
+python -m venv venv
+```
+3. activate venv by entering: 
+```
+source venv/bin/activate
+```
+4. next list packages to verify it's empty
+```
+pip list
+```
 
 ![image](https://user-images.githubusercontent.com/96390601/227734591-e887f0c1-f99b-44df-9f88-47804d92b3a7.png)
 
