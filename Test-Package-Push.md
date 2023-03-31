@@ -10,3 +10,7 @@ pip install cinquis-util
 ```
 python
 ```
+4. Try importing the module:
+```
+from cinquis_util import text_analytics as ta
+```
